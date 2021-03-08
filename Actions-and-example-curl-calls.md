@@ -1,0 +1,1 @@
+All existing actions and an example curl call for every action is descriped in these pages.
